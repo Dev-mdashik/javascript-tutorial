@@ -1,0 +1,140 @@
+:root {
+    --color : #111111ec;
+    --primary : #fa2e13f8;
+    --light : #f5a99f;
+    --white : #f7f4f4;
+    --grey : grey;
+}
+
+body {
+    margin: 0 40px;
+    padding: 0;
+    box-sizing: border-box;    
+    letter-spacing: 0.3px;
+    background: var(--white);
+}
+
+.wrapper nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;        
+}
+
+.wrapper nav .title h1 {
+ color: var(--color);
+ font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+}
+
+.wrapper nav .title span{
+ color: var(--primary);
+}
+
+nav ul { display: flex; gap: 40px;}
+nav ul li { list-style: none; cursor: pointer; color: var(--color); font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; font-weight: 500;}
+nav ul li:hover{ color: var(--primary); transition: .2s ease;}
+
+@keyframes juster {
+    0% {        
+        width: 0px;
+    }
+    100% {
+        width: 0%;
+    }
+}
+
+.hero-section {
+    position: relative;
+    margin: 40px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-section div { position: relative;}
+.hero-section img {
+    height: 20rem;
+    width: 30rem;
+    object-fit: cover;
+    border-radius: 5rem;
+    box-shadow: 1px 8px 15px 6px #0000002a;
+}
+
+.hero-section div::before {
+    content: '';
+    position: absolute;
+    height: 20rem;
+    width: 30rem;
+    object-fit: cover;
+    border-radius: 5rem;
+    box-shadow: 1px 8px 15px 6px #0000002a;
+    background: linear-gradient(45deg, var(--color), var(--primary))    
+}
+
+.hero-section h1 {
+    font-size: 42px;
+    font-weight: 700;
+    /* font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+    width: 30rem;
+    color: var(--color);
+    line-height: 1.3;
+    margin: 0;
+}
+
+.hero-section h1 span {
+    color: var(--primary);
+    text-transform: capitalize;    
+}
+
+.hero-section div section {        
+    height: 20rem;
+    width: 20rem;
+    position: absolute;
+    top: 0;
+}
+
+.hero-section div span {    
+    background: var(--primary);
+    position: absolute;
+    /* box-shadow: 1px 2px 4px 5px var(--light); */
+}
+.hero-section div span.dot-1 {    
+    top: 13rem;
+    left: -3rem;
+    height: 30px;
+    width: 30px;
+    border-radius: 50px;
+    animation: animation linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+@keyframes animation {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+.hero-section div span.dot-2 {    
+    top: 19rem;
+    left: -4rem;
+    z-index: -9;
+    height: 80px;
+    width: 80px;
+    border-radius: 50px;
+    animation: animation linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+.hero-section div span.dot-3 {    
+    top: 21rem;
+    left: 4.5rem;
+    height: 30px;
+    width: 30px;
+    border-radius: 50px;
+    animation: animation linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
